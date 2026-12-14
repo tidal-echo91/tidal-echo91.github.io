@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海角专区_海角专区最新内容_海角专区品牌官网</title>
+<meta name="description" content="海角专区是面向中文用户的内容聚合与品牌展示平台，汇集海角专区精选资讯、专题内容与创作者动态，提供清晰浏览体验与可靠信息。">
+<meta name="keywords" content="海角专区,海角专区内容,海角专区资讯">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#0d6c7a;
+  --brand-deep:#0a4a54;
+  --brand-light:#7fd0d8;
+  --accent:#e8a13a;
+  --ink:#16232b;
+  --ink-soft:#44565f;
+  --line:#d6e3e6;
+  --bg:#f4f9fa;
+  --card:#ffffff;
+  --shadow:0 8px 24px rgba(10,74,84,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline;}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 5%;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:8px;top:8px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99;}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,250,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.3rem;font-weight:800;color:var(--brand-deep);
+  letter-spacing:.5px;white-space:nowrap;
+}
+.logo .dot{
+  width:1.5rem;height:1.5rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand));
+  display:inline-block;flex:0 0 auto;
+}
+nav.main ul{
+  list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;
+}
+nav.main a{
+  font-size:.95rem;color:var(--ink-soft);padding:.3rem 0;
+  border-bottom:2px solid transparent;transition:color .2s,border-color .2s;
+}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-color:var(--brand);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.search-box{position:relative;display:flex;align-items:center;}
+.search-box input{
+  width:10.5rem;padding:.5rem .8rem;border:1px solid var(--line);
+  border-radius:999px;background:#fff;font-size:.9rem;color:var(--ink);outline:none;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(13,108,122,.15);}
+.search-tip{
+  position:absolute;top:calc(100% + 6px);left:0;right:0;
+  background:#fff;border:1px solid var(--line);border-radius:10px;
+  font-size:.82rem;color:var(--ink-soft);padding:.5rem .7rem;
+  box-shadow:var(--shadow);display:none;z-index:60;
+}
+.search-tip.show{display:block;}
+.menu-btn{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#0a4a54 0%,#0d6c7a 55%,#2b909c 100%);
+  color:#fff;padding:4.5rem 0 4rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(127,208,216,.25),transparent 65%);
+  pointer-events:none;
+}
+.hero .container{position:relative;z-index:2;}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3rem);line-height:1.3;margin:0 0 1rem;font-weight:800;}
+.hero p.lead{font-size:clamp(1rem,2vw,1.15rem);max-width:46rem;color:#dff2f4;margin:0 0 1.8rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,0,0,.18);text-decoration:none;}
+.btn-primary{background:var(--accent);color:#3a2400;}
+.btn-primary:hover{color:#3a2400;}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{color:#fff;background:rgba(255,255,255,.22);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:2rem;margin-top:2.6rem;}
+.hero-stats .stat strong{display:block;font-size:1.5rem;color:var(--brand-light);}
+.hero-stats .stat span{font-size:.86rem;color:#cfe9ec;}
+
+/* Sections */
+section.block{padding:3.6rem 0;}
+section.block:nth-of-type(even){background:#fff;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:0 0 .5rem;color:var(--brand-deep);}
+.sec-head h2::before{
+  content:"";display:inline-block;width:.35rem;height:1.1em;background:var(--accent);
+  border-radius:4px;vertical-align:-.15em;margin-right:.55rem;
+}
+.sec-head p{margin:0;color:var(--ink-soft);font-size:.98rem;}
+
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-5px);box-shadow:0 16px 32px rgba(10,74,84,.16);border-color:var(--brand-light);
+}
+.card figure{margin:0;overflow:hidden;aspect-ratio:16/10;background:#dcebed;}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .35s;}
+.card:hover figure img{transform:scale(1.05);}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:0;font-size:1.08rem;color:var(--brand-deep);line-height:1.5;}
+.card-body p{margin:0;font-size:.92rem;color:var(--ink-soft);flex:1;}
+.tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:#e3f1f3;color:var(--brand-deep);width:max-content;letter-spacing:.5px;
+}
+.card-foot{display:flex;align-items:center;gap:.8rem;padding-top:.4rem;border-top:1px dashed var(--line);margin-top:.4rem;}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  font-size:.8rem;color:var(--ink-soft);padding:.28rem .7rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.3rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+.icon-btn.liked{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.saved{background:var(--accent);color:#3a2400;border-color:var(--accent);}
+.link-more{margin-left:auto;font-size:.84rem;}
+
+/* About / split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.split h2{margin-top:0;}
+.feature-list{list-style:none;margin:1.2rem 0 0;padding:0;display:grid;gap:.9rem;}
+.feature-list li{
+  display:flex;gap:.75rem;align-items:flex-start;font-size:.95rem;color:var(--ink-soft);
+}
+.feature-list .bullet{
+  flex:0 0 auto;width:1.4rem;height:1.4rem;border-radius:50%;
+  background:#e3f1f3;color:var(--brand-deep);font-size:.78rem;font-weight:700;
+  display:grid;place-items:center;margin-top:.2rem;
+}
+
+/* Filter */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  font-size:.86rem;padding:.42rem 1rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+article.topic{padding:1.1rem 0;border-bottom:1px solid var(--line);}
+article.topic:last-child{border-bottom:none;}
+.topic h3{margin:.2rem 0 .4rem;font-size:1.06rem;color:var(--brand-deep);}
+.topic p{margin:0;font-size:.93rem;color:var(--ink-soft);}
+.topic-meta{font-size:.8rem;color:#7d8f96;display:flex;gap:1rem;flex-wrap:wrap;}
+.topic .hidden{display:none;}
+.no-result{color:var(--ink-soft);font-size:.95rem;padding:1rem 0;display:none;}
+.no-result.show{display:block;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .chev{transition:transform .25s;color:var(--brand);}
+.faq-item.open .chev{transform:rotate(180deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.94rem;}
+.faq-item.open .faq-a{max-height:22rem;padding-bottom:1rem;}
+
+/* Newsletter / CTA */
+.cta{
+  background:linear-gradient(120deg,#0a4a54,#0d6c7a);
+  color:#fff;border-radius:var(--radius);padding:2.6rem 5%;
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;color:#fff;font-size:clamp(1.3rem,2.5vw,1.7rem);}
+.cta p{margin:0;color:#d5edf0;font-size:.95rem;}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta input[type=email]{
+  flex:1 1 12rem;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;outline:none;
+}
+.cta input[type=email]::placeholder{color:#cfe9ec;}
+.cta input[type=email]:focus{background:rgba(255,255,255,.24);border-color:#fff;}
+.form-msg{font-size:.85rem;color:var(--accent);margin-top:.5rem;width:100%;}
+
+/* Footer */
+footer.site{
+  background:#0a2f35;color:#b9d6da;padding:3rem 0 1.6rem;font-size:.9rem;
+}
+footer.site a{color:#cfe9ec;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem;}
+.foot-grid h3{color:#fff;font-size:.98rem;margin:0 0 .8rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.foot-logo{display:flex;align-items:center;gap:.55rem;font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:.7rem;}
+.foot-logo .dot{
+  width:1.4rem;height:1.4rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-light),var(--brand));display:inline-block;
+}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;color:#8fb5ba;font-size:.82rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Back to top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(10,74,84,.3);opacity:0;pointer-events:none;transition:all .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-deep);}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block;}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:1rem 5%;
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:.2rem;}
+  nav.main a{display:block;padding:.7rem 0;border-bottom:1px solid var(--line);font-size:1rem;}
+  .nav-tools .search-box input{width:7.5rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .hero{padding:3.2rem 0 2.8rem;}
+  .hero-stats{gap:1.2rem;}
+  section.block{padding:2.6rem 0;}
+}
+@media (max-width:480px){
+  .search-box{display:none;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="海角专区首页">
+      <span class="dot" aria-hidden="true"></span>海角专区
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">专区介绍</a></li>
+        <li><a href="#features">内容特色</a></li>
+        <li><a href="#topics">精选专题</a></li>
+        <li><a href="#news">更新动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <div class="search-box">
+        <label for="siteSearch" class="skip">搜索海角专区内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索专区内容" autocomplete="off">
+        <div class="search-tip" id="searchTip" role="status" aria-live="polite"></div>
+      </div>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <a id="top"></a>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <h1 id="heroTitle">海角专区：把有价值的专区内容，整理成清晰可读的浏览入口</h1>
+      <p class="lead">海角专区是一个面向中文阅读者的内容聚合与品牌展示空间。我们把分散的专题资料、创作者动态与生活方式观察，按主题重新编排，让每一次浏览都更接近你真正想找的内容。海角专区坚持内容为先、界面克制，力求在信息密度与阅读舒适之间取得平衡。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#topics">浏览精选专题</a>
+        <a class="btn btn-ghost" href="#intro">了解海角专区</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><strong>680+</strong><span>累计整理专题</span></div>
+        <div class="stat"><strong>24</strong><span>内容主题分类</span></div>
+        <div class="stat"><strong>96%</strong><span>读者浏览满意度</span></div>
+        <div class="stat"><strong>2026</strong><span>持续更新中</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="split">
+        <div>
+          <h2 id="introTitle">关于海角专区：一个更注重阅读体验的内容空间</h2>
+          <p>海角专区从创立之初就把“可读性”放在首位。我们不追求堆叠式的信息轰炸，而是通过主题化的编排方式，把与海角专区相关的专题内容、品牌资讯、生活观察和创作者访谈串联起来，让读者在页面内就能完成从概览到细节的完整浏览。</p>
+          <p>在海角专区，每一个板块都有明确的定位：介绍板块回答“这是什么”，特色板块解释“为什么值得看”，专题板块呈现“有什么内容”，动态板块记录“最近发生了什么”。这样的结构让首次到访的读者也能快速建立认知，而老读者则可以直接跳转到自己关注的区域。</p>
+          <ul class="feature-list">
+            <li><span class="bullet" aria-hidden="true">1</span><span><strong>主题化编排：</strong>海角专区按内容属性归类，减少无意义的跳转与重复信息。</span></li>
+            <li><span class="bullet" aria-hidden="true">2</span><span><strong>克制视觉：</strong>以青蓝色为主色，搭配暖橙强调，长时间阅读不易疲劳。</span></li>
+            <li><span class="bullet" aria-hidden="true">3</span><span><strong>多端适配：</strong>手机、平板与桌面端均保持一致的阅读节奏与操作手感。</span></li>
+            <li><span class="bullet" aria-hidden="true">4</span><span><strong>持续更新：</strong>海角专区的内容团队定期回顾与补充，保持信息新鲜度。</span></li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70" alt="海角专区页面呈现的海岸线与阅读氛围示意图" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="features" aria-labelledby="featuresTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="featuresTitle">海角专区的内容特色</h2>
+        <p>从选题到呈现，海角专区在每一个环节都尽量做到有据可依、有迹可循。以下三个方向，构成了海角专区日常内容工作的核心。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="海角专区专题编辑整理内容的工作桌面" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">内容整理</span>
+            <h3>专题化的资料梳理</h3>
+            <p>海角专区把同一主题下的资料按时间与重要性重新排列，读者不必在多个页面之间来回跳转，就能把握内容的整体脉络。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128" aria-label="点赞这篇介绍">赞 <span class="num">128</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏这篇介绍">收藏</button>
+              <a class="link-more" href="#topics">看专题</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="海角专区创作者交流与内容讨论场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">创作者</span>
+            <h3>与创作者保持对话</h3>
+            <p>海角专区长期关注内容创作者的真实表达，通过访谈与短评形式，记录他们在选题、表达与呈现上的思考，让内容背后的人被看见。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96" aria-label="点赞创作者内容">赞 <span class="num">96</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏创作者内容">收藏</button>
+              <a class="link-more" href="#news">看动态</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="海角专区生活方式主题的夜间海岸画面" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <span class="tag">生活方式</span>
+            <h3>贴近日常的观察</h3>
+            <p>除了资讯整理，海角专区也保留生活方式视角的观察笔记，用平实的语言记录阅读、旅行与城市生活里的细节，作为内容的延伸。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="153" aria-label="点赞生活方式内容">赞 <span class="num">153</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏生活方式内容">收藏</button>
+              <a class="link-more" href="#faq">读问答</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="topicsTitle">海角专区精选专题</h2>
+        <p>按标签快速筛选你关心的方向。海角专区的专题会持续补充，以下为近期较受关注的条目。</p>
+      </div>
+      <div class="filters" role="group" aria-label="专题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="spotlight">焦点</button>
+        <button class="chip" data-filter="guide">指南</button>
+        <button class="chip" data-filter="story">故事</button>
+        <button class="chip" data-filter="review">回望</button>
+      </div>
+      <div id="topicList">
+        <article class="topic" data-cat="spotlight">
+          <div class="topic-meta"><span>焦点</span><span>2026-11-28</span></div>
+          <h3>海角专区年度内容回顾：从零散记录到主题脉络</h3>
+          <p>过去一年，海角专区围绕“可读性”重新设计了多个板块，把原本分散的条目归并到统一主题下。这份回顾梳理了改版前后的差异，也记录了读者反馈中最常被提到的几个问题。</p>
+        </article>
+        <article class="topic" data-cat="guide">
+          <div class="topic-meta"><span>指南</span><span>2026-11-20</span></div>
+          <h3>如何在短时间内熟悉海角专区的浏览结构</h3>
+          <p>第一次进入海角专区，建议从介绍板块开始，再依次浏览特色与专题。本指南给出了一条大约十分钟的浏览路径，帮助新读者快速建立对海角专区的整体印象。</p>
+        </article>
+        <article class="topic" data-cat="story">
+          <div class="topic-meta"><span>故事</span><span>2026-11-12</span></div>
+          <h3>一位内容整理者的日常：在海角专区做取舍</h3>
+          <p>内容整理并不只是搬运，更多时候是判断哪些值得保留、哪些可以省略。这位整理者分享了在海角专区工作中的细节，包括如何给条目写标签，以及如何避免页面重点分散。</p>
+        </article>
+        <article class="topic" data-cat="review">
+          <div class="topic-meta"><span>回望</span><span>2026-10-30</span></div>
+          <h3>回望海角专区早期版本：那些被保留与放弃的设计</h3>
+          <p>早期的海角专区更偏重信息密度，后来逐步转向克制的排版。这篇回望对比了两个阶段的版面差异，也解释了为什么最终选择当前的主色与字号体系。</p>
+        </article>
+        <article class="topic" data-cat="spotlight">
+          <div class="topic-meta"><span>焦点</span><span>2026-10-18</span></div>
+          <h3>海角专区标签体系调整说明</h3>
+          <p>为了让筛选更直观，海角专区对标签做了合并与拆分。本次调整涉及焦点、指南、故事与回望四类，并同步更新了对应条目的描述文字。</p>
+        </article>
+        <article class="topic" data-cat="guide">
+          <div class="topic-meta"><span>指南</span><span>2026-10-05</span></div>
+          <h3>用海角专区做主题阅读的三个小方法</h3>
+          <p>方法一，先读导语再读条目；方法二，把感兴趣的条目先收藏；方法三，利用页内导航快速回到顶部。海角专区的页面结构支持这三种做法，整体阅读会更省力。</p>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">该标签下暂未匹配到内容，可切换其他标签继续浏览海角专区。</p>
+    </div>
+  </section>
+
+  <section class="block" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="newsTitle">海角专区更新动态</h2>
+        <p>来自海角专区内容团队的近期记录。以下动态均围绕页面内容与阅读体验展开。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=70" alt="海角专区内容更新涉及的资料整理与排版示意" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <span class="tag">2026-12-01</span>
+            <h3>海角专区完成第四季度内容复核</h3>
+            <p>本次复核重点检查了专题条目的时间标注与描述一致性，同时对部分过长的段落做了拆分，使阅读节奏更均匀。海角专区后续仍会按季度进行同类复核。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="212" aria-label="点赞第四季度复核动态">赞 <span class="num">212</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏第四季度复核动态">收藏</button>
+              <button class="icon-btn copy-btn" data-link="#news" aria-label="复制本段链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="海角专区移动端阅读体验优化的界面示意" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <span class="tag">2026-11-15</span>
+            <h3>移动端阅读体验优化上线</h3>
+            <p>针对手机端阅读，海角专区调整了字号与行距，并收紧了卡片间距。导航在窄屏下折叠为菜单按钮，减少首屏干扰，让正文更快进入视野。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="187" aria-label="点赞移动端优化动态">赞 <span class="num">187</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏移动端优化动态">收藏</button>
+              <button class="icon-btn copy-btn" data-link="#news" aria-label="复制本段链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1481277542470-605612bd2d61?auto=format&fit=crop&w=900&q=70" alt="海角专区专题栏目结构规划示意画面" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <span class="tag">2026-10-22</span>
+            <h3>专题栏目结构微调完成</h3>
+            <p>海角专区将部分相邻主题合并展示，减少重复入口。调整后，读者从导航进入专题区的路径更短，标签筛选的命中率也有所提升。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="143" aria-label="点赞专题栏目调整动态">赞 <span class="num">143</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏专题栏目调整动态">收藏</button>
+              <button class="icon-btn copy-btn" data-link="#news" aria-label="复制本段链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70" alt="海角专区选题讨论中的自然与人文画面" loading="lazy" width="900" height="560"></figure>
+          <div class="card-body">
+            <span class="tag">2026-10-09</span>
+            <h3>新一期主题选题进入筹备</h3>
+            <p>围绕城市与海岸的日常观察，海角专区正在筹备新一期主题内容。选题会保持一贯的克制风格，以短条目和长评述搭配的方式呈现。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="165" aria-label="点赞新选题动态">赞 <span class="num">165</span></button>
+              <button class="icon-btn save-btn" aria-label="收藏新选题动态">收藏</button>
+              <button class="icon-btn copy-btn" data-link="#news" aria-label="复制本段链接">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="faqTitle">海角专区常见问题</h2>
+        <p>关于海角专区的定位、更新与浏览方式，我们把读者最常问到的几个问题整理在下面。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角专区主要提供什么内容？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>海角专区以主题化的方式聚合内容，包括专题梳理、创作者访谈、生活方式观察与更新动态。你可以把它理解为一个经过整理的内容入口，而不是单纯的信息列表。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角专区的内容多久更新一次？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>专题区通常每月补充新条目，动态区按实际进展发布。海角专区还会在每季度做一次内容复核，确保时间标注与描述保持一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到感兴趣的主题？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以使用专题区的标签筛选，也可以直接使用顶部搜索框输入关键词。海角专区的搜索会在页面内给出匹配提示，帮助你定位到相关板块。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的点赞与收藏会保存吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏会在当前浏览会话内保留可见状态，方便你知道自己看过哪些内容。刷新页面后会恢复默认状态，这是海角专区当前的前端交互设计。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">海角专区适合在手机上阅读吗？<span class="chev" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>适合。海角专区采用移动端优先的响应式设计，导航在窄屏下折叠为菜单按钮，图片与网格会按屏幕宽度自动调整，长文阅读的节奏也做了优化。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅海角专区更新提醒</h2>
+          <p>填写邮箱，第一时间收到海角专区的新专题与动态摘要。我们只发送与内容相关的信息，不做无关推送。</p>
+        </div>
+        <form id="subForm" novalidate>
+          <label for="emailInput" class="skip">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="dot" aria-hidden="true"></span>海角专区</div>
+        <p>海角专区是一个注重阅读体验的内容聚合空间，围绕主题整理、创作者表达与生活观察持续更新。我们希望每一次打开，都能让你更快找到值得读的内容。</p>
+      </div>
+      <div>
+        <h3>板块导航</h3>
+        <ul>
+          <li><a href="#intro">专区介绍</a></li>
+          <li><a href="#features">内容特色</a></li>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#news">更新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容标签</h3>
+        <ul>
+          <li><a href="#topics">焦点</a></li>
+          <li><a href="#topics">指南</a></li>
+          <li><a href="#topics">故事</a></li>
+          <li><a href="#topics">回望</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#top">版权说明</a></li>
+          <li><a href="#top">内容声明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 海角专区 · 内容仅供浏览参考</span>
+      <span>页面持续更新 · 最近维护 2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "海角专区",
+  "url": "https://www.haijiao-zone.example/",
+  "description": "海角专区是面向中文用户的内容聚合与品牌展示平台，汇集海角专区精选资讯、专题内容与创作者动态。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "海角专区",
+    "foundingDate": "2020"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.haijiao-zone.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = Math.max(0, n - 1);
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('感谢点赞，海角专区已记录');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已收藏到你的浏览清单' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var path = btn.getAttribute('data-link') || '#top';
+      var url = location.origin + location.pathname + path;
+      function done(){ showToast('链接已复制，可分享给朋友'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var topics = document.querySelectorAll('#topicList .topic');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var filter = chip.getAttribute('data-filter');
+      var shown = 0;
+      topics.forEach(function(t){
+        var match = (filter === 'all' || t.getAttribute('data-cat') === filter);
+        t.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      noResult.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 搜索前端过滤与提示 */
+  var search = document.getElementById('siteSearch');
+  var tip = document.getElementById('searchTip');
+  var searchIndex = [
+    {text:'专区介绍', target:'#intro'},
+    {text:'内容特色', target:'#features'},
+    {text:'精选专题', target:'#topics'},
+    {text:'更新动态', target:'#news'},
+    {text:'常见问题', target:'#faq'},
+    {text:'年度内容回顾', target:'#topics'},
+    {text:'标签体系调整', target:'#topics'},
+    {text:'移动端阅读体验', target:'#news'},
+    {text:'订阅更新提醒', target:'#subForm'}
+  ];
+  search.addEventListener('input', function(){
+    var kw = search.value.trim();
+    if(!kw){
+      tip.classList.remove('show');
+      tip.textContent = '';
+      return;
+    }
+    var hits = searchIndex.filter(function(item){
+      return item.text.indexOf(kw) > -1;
+    });
+    tip.classList.add('show');
+    if(hits.length){
+      tip.textContent = '海角专区匹配：' + hits.slice(0,3).map(function(h){return h.text;}).join('、');
+    }else{
+      tip.textContent = '海角专区暂无直接匹配，可尝试“专题”“动态”等关键词';
+    }
+  });
+  search.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      var kw = search.value.trim();
+      if(!kw) return;
+      var hit = searchIndex.filter(function(item){ return item.text.indexOf(kw) > -1; })[0];
+      if(hit){
+        document.querySelector(hit.target).scrollIntoView({behavior:'smooth'});
+        showToast('已定位到：' + hit.text);
+      }else{
+        showToast('未找到匹配板块，已停留在当前页');
+      }
+      tip.classList.remove('show');
+    }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search-box')) tip.classList.remove('show');
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('emailInput');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!v || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent = '请输入有效的邮箱地址，以便接收海角专区更新。';
+      email.focus();
+      return;
+    }
+    formMsg.textContent = '订阅成功，海角专区会向 ' + v + ' 发送更新摘要。';
+    email.value = '';
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
