@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国产女久久九久小草免费在线看_影视内容导航_浏览器在线观看指南</title>
+<meta name="description" content="国产女久久九久小草免费在线看栏目为影视爱好者整理浏览器端在线观看的入口说明、清晰度与字幕体验、移动端适配建议与常见问题解答，帮助用户快捷找到想看的影视内容。">
+<meta name="keywords" content="国产女久久九久小草免费在线看,影视内容导航,浏览器在线观看">
+<meta name="robots" content="index,follow">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5fd0;
+  --brand-dark:#1e3f92;
+  --brand-soft:#e7eefc;
+  --accent:#f0803c;
+  --accent-soft:#fdeade;
+  --ink:#1b2233;
+  --ink-2:#4a5568;
+  --ink-3:#6b7688;
+  --line:#dfe4ee;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(31,48,94,.08);
+  --shadow-hover:0 14px 36px rgba(31,48,94,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.55rem,4vw,2.4rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.6vw,1.75rem);position:relative;padding-left:.7em}
+h2::before{content:"";position:absolute;left:0;top:.18em;bottom:.18em;width:6px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+h3{font-size:clamp(1.05rem,2vw,1.22rem);color:var(--brand-dark)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1140px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:8px;z-index:999;box-shadow:var(--shadow)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(.95rem,2.2vw,1.16rem);color:var(--ink);letter-spacing:.2px}
+.logo .mark{
+  width:38px;height:38px;flex:0 0 38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#5c8ef0 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:0;
+}
+.logo:hover{color:var(--brand-dark)}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:8px 12px;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:8px 13px;border-radius:999px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.header-tools{display:flex;align-items:center;gap:8px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(240,128,60,.20),transparent 62%),
+    radial-gradient(760px 420px at 6% 0%,rgba(47,95,208,.20),transparent 65%),
+    linear-gradient(160deg,#eef3fd,#fdf6f0);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center;padding:clamp(32px,6vw,68px) 0}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:700;letter-spacing:1px;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:6px 14px;border-radius:999px;margin-bottom:16px;box-shadow:var(--shadow);
+}
+.hero .eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:inline-block}
+.hero p.lead{font-size:clamp(.98rem,1.8vw,1.08rem);color:var(--ink-2);max-width:56ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:12px;font-weight:700;font-size:.96rem;cursor:pointer;
+  border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,95,208,.30)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:0 12px 26px rgba(47,95,208,.36)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);box-shadow:var(--shadow)}
+.btn-ghost:hover{transform:translateY(-2px);border-color:var(--brand);color:var(--brand-dark)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative;border-radius:calc(var(--radius) + 6px);overflow:hidden;box-shadow:0 24px 56px rgba(31,48,94,.22)}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:36px 18px 14px;color:#fff;font-size:.84rem;
+  background:linear-gradient(180deg,transparent,rgba(15,23,42,.78));
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 16px;
+  box-shadow:var(--shadow);min-width:110px;
+}
+.stat b{display:block;font-size:1.18rem;color:var(--brand-dark);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-3)}
+
+/* section basics */
+section{padding:clamp(38px,6vw,68px) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(18px,3vw,30px)}
+.section-head p{color:var(--ink-3)}
+.surface{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:8px 16px;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,95,208,.28)}
+.searchbox{display:flex;gap:8px;flex:1 1 260px;max-width:340px}
+.searchbox input{
+  flex:1;border:1px solid var(--line);border-radius:10px;padding:10px 14px;font-size:.92rem;
+  background:#fff;color:var(--ink);font-family:inherit;
+}
+.searchbox input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.searchbox button{border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;padding:0 16px;cursor:pointer;font-weight:700}
+.searchbox button:hover{background:var(--brand-dark)}
+.filter-note{font-size:.86rem;color:var(--ink-3);margin:0 0 14px}
+.empty-tip{display:none;padding:26px;text-align:center;color:var(--ink-3);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* cards */
+.grid{display:grid;gap:clamp(14px,2.4vw,24px);grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6d4ee}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .4s ease}
+.card:hover img{transform:scale(1.035)}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card h3{margin:0;font-size:1.04rem}
+.card p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.meta-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.tag{font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);padding:3px 10px;border-radius:999px;font-weight:600}
+.tag.alt{background:var(--accent-soft);color:#a8500f}
+.card-actions{display:flex;gap:8px;align-items:center;padding:0 18px 16px}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:10px;padding:7px 12px;font-size:.84rem;font-weight:600;cursor:pointer;
+  transition:all .18s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:1px}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a8500f}
+.icon-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+
+/* two column feature */
+.feature-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,44px);align-items:start}
+.article-list{display:grid;gap:16px}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;
+  box-shadow:var(--shadow);transition:box-shadow .2s,transform .2s;
+}
+.article-item:hover{box-shadow:var(--shadow-hover);transform:translateY(-2px)}
+.article-item h3{margin:0 0 6px;font-size:1.02rem}
+.article-item .date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.article-item p{margin:6px 0 0;font-size:.9rem}
+.aside-box{
+  background:linear-gradient(165deg,#fff,#f3f7ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);
+}
+.aside-box h3{margin-top:0}
+.aside-box ul{margin:0;padding-left:1.1em;color:var(--ink-2);font-size:.92rem}
+.aside-box li{margin-bottom:8px}
+.mini-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.mini-list li{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;color:var(--ink-2)}
+.mini-list .dot{flex:0 0 22px;height:22px;border-radius:7px;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.72rem;font-weight:800}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:860px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:16px 20px;cursor:pointer;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:12px;
+  align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.9rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 20px}
+.faq-a p{padding:0 0 16px;margin:0;font-size:.92rem}
+
+/* timeline */
+.timeline{position:relative;display:grid;gap:18px;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--brand),var(--accent))}
+.tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow)}
+.tl-item::before{content:"";position:absolute;left:-22px;top:22px;width:12px;height:12px;border-radius:50%;background:#fff;border:3px solid var(--brand)}
+.tl-item time{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.tl-item h3{margin:4px 0 4px;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#4a7ae0);
+  color:#fff;border-radius:calc(var(--radius) + 6px);padding:clamp(24px,4vw,40px);
+  display:flex;flex-wrap:wrap;gap:20px;align-items:center;justify-content:space-between;
+  box-shadow:0 20px 48px rgba(31,63,146,.28);
+}
+.cta-strip h2{color:#fff;padding-left:0}
+.cta-strip h2::before{display:none}
+.cta-strip p{color:#dbe6ff;margin:0;max-width:52ch}
+.cta-strip .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-strip .btn-ghost:hover{background:var(--accent-soft);color:#a8500f}
+
+/* footer */
+.site-footer{background:#151d2e;color:#aeb9cf;padding:48px 0 28px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(20px,4vw,40px)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer p{color:#9aa7bf;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:.9rem}
+.site-footer a{color:#c3cde0}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8390a8;
+}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);font-size:1.1rem;
+  box-shadow:var(--shadow-hover);cursor:pointer;display:none;place-items:center;z-index:120;
+}
+.to-top.show{display:grid}
+.to-top:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+  background:#1b2233;color:#fff;padding:12px 20px;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 32px rgba(10,18,40,.36);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(15,23,42,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;padding:20px;z-index:300;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px;
+  box-shadow:0 30px 70px rgba(10,18,40,.4);position:relative;animation:pop .22s ease;
+}
+@keyframes pop{from{transform:scale(.96);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin-top:0}
+.modal p{font-size:.92rem}
+.modal textarea{width:100%;min-height:100px;border:1px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:.92rem;resize:vertical}
+.modal textarea:focus{outline:2px solid var(--brand);outline-offset:1px}
+.modal-close{
+  position:absolute;right:14px;top:12px;border:0;background:var(--brand-soft);color:var(--brand-dark);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;cursor:pointer;line-height:1;
+}
+.modal-close:hover{background:var(--accent-soft);color:#a8500f}
+.modal-fields{display:grid;gap:10px;margin-top:12px}
+.modal-fields input{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:.92rem;font-family:inherit}
+.modal-fields input:focus{outline:2px solid var(--brand);outline-offset:1px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .feature-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 4vw 16px;
+    box-shadow:0 18px 30px rgba(31,48,94,.14);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:2px}
+  .main-nav a{border-radius:10px;padding:11px 14px}
+  .header-tools .btn{padding:9px 14px;font-size:.86rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .searchbox{max-width:none}
+  .cta-strip{flex-direction:column;align-items:flex-start}
+  .footer-grid{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .stat{flex:1 1 40%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国产女久久九久小草免费在线看",
+  "alternateName":"国产女久久九久小草免费在线看栏目",
+  "url":"https://example.com/",
+  "description":"国产女久久九久小草免费在线看栏目，整理浏览器在线观看的入口说明、清晰度与字幕体验、移动端适配建议与常见问题解答。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"国产女久久九久小草免费在线看",
+    "logo":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=200&q=70"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="国产女久久九久小草免费在线看 首页">
+      <span class="mark" aria-hidden="true">久久</span>
+      <span>国产女久久九久小草免费在线看</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">栏目介绍</a></li>
+        <li><a href="#library">内容精选</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#journal">看点资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="header-tools">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+      <button class="btn btn-primary" id="openSubmit">投稿入口</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>影视内容导航 · 浏览器端体验</span>
+        <h1>国产女久久九久小草免费在线看：一份靠谱的浏览器在线观看指引</h1>
+        <p class="lead">很多人搜索「国产女久久九久小草免费在线看」，真正想找的其实是一条清晰的路径：从入口说明到清晰度选择，从字幕体验到移动端适配。本栏目把散落的信息整理成可读、可查、可收藏的内容导航，让每一次打开浏览器都更从容。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">浏览内容精选</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats" aria-label="栏目数据概览">
+          <div class="stat"><b>6 大</b><span>内容板块</span></div>
+          <div class="stat"><b>28 篇</b><span>指南与看点</span></div>
+          <div class="stat"><b>每日</b><span>更新维护</span></div>
+          <div class="stat"><b>多端</b><span>响应式适配</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=1200&q=75" alt="观众在客厅大屏幕上浏览在线影视内容导航页面" width="1200" height="825" loading="eager">
+        <figcaption>大屏、平板与手机三种尺寸下的在线观看体验，都能在导航里找到对应建议。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <h2>栏目介绍：为什么需要一份内容导航</h2>
+        <p>搜索一个关键词只要几秒，但从关键词到真正舒适的观看体验，中间隔着入口选择、清晰度、字幕、广告干扰与设备适配等一连串细节。本栏目围绕「国产女久久九久小草免费在线看」这一主题，提供围绕在线观看体验的实用信息梳理。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="article-list">
+          <article class="article-item">
+            <span class="date">定位说明</span>
+            <h3>不是片库，而是观看前的信息整理</h3>
+            <p>我们不做内容存储，也不提供任何影片文件。栏目专注整理观看前需要的判断依据：页面是否支持清晰度切换、字幕是否完整、移动端是否横向适配、加载速度是否稳定。把这些点讲清楚，用户就能更高效地形成自己的判断。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">结构说明</span>
+            <h3>六大板块，从了解到查阅</h3>
+            <p>栏目介绍负责说明定位，内容精选提供可筛选的条目，观看指南给出操作性建议，看点资讯记录体验变化，常见问题解答高频疑问，联系与投稿则让栏目保持可维护。六个板块之间互为索引，适合先通读，再按需回查。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">适用人群</span>
+            <h3>给不同设备、不同习惯的观众</h3>
+            <p>通勤族更在意手机端的操作路径与流量消耗，家庭用户更关心大屏投屏与字幕大小，深夜观看者则更在乎深色界面与音量控制。同一套内容导航，会在不同使用场景里给出不同侧重点，这也是本栏目持续补充的动因。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">内容原则</span>
+            <h3>信息可核对，表述不夸大</h3>
+            <p>栏目内的条目描述、体验建议与常见问答均以可读性和可操作性为优先。涉及第三方入口时，我们建议用户自行核验域名与隐私声明，不轻信任何要求下载安装未知程序的引导。理性判断，是良好观看体验的第一步。</p>
+          </article>
+        </div>
+        <aside class="aside-box">
+          <h3>读者常看的三个方向</h3>
+          <ul class="mini-list">
+            <li><span class="dot">01</span><span>如何在手机端快速找到适配竖屏的内容入口说明。</span></li>
+            <li><span class="dot">02</span><span>清晰度自动切换与手动锁定的区别，以及何时应该手动锁定。</span></li>
+            <li><span class="dot">03</span><span>字幕、音轨、倍速这些播放设置的优先级与常见误区。</span></li>
+          </ul>
+          <h3 style="margin-top:22px">更新节奏</h3>
+          <p style="font-size:.92rem;margin-bottom:0">栏目内容按周整理，遇到体验层面的明显变化会加更一期看点资讯。所有条目均可通过下方内容精选的筛选与搜索功能快速定位。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" class="surface">
+    <div class="container">
+      <div class="section-head">
+        <h2>内容精选：按主题筛选的条目清单</h2>
+        <p>下列条目围绕在线观看体验展开，覆盖入口判断、播放设置、设备适配与安全习惯四个主题。使用标签筛选或关键词搜索可以快速缩小范围，点击收藏按钮可留下阅读标记。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="主题筛选">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" type="button" data-filter="entry" aria-pressed="false">入口判断</button>
+          <button class="chip" type="button" data-filter="player" aria-pressed="false">播放设置</button>
+          <button class="chip" type="button" data-filter="device" aria-pressed="false">设备适配</button>
+          <button class="chip" type="button" data-filter="safety" aria-pressed="false">安全习惯</button>
+        </div>
+        <form class="searchbox" id="searchForm" role="search" aria-label="搜索条目">
+          <label class="skip" for="searchInput">搜索条目关键词</label>
+          <input id="searchInput" type="search" placeholder="搜索：字幕、投屏、倍速…" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 8 条内容，共 8 条。</p>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，换个关键词或切回「全部」试试。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="entry" data-keywords="入口 域名 判断 链接 导航">
+          <img src="https://images.unsplash.com/photo-1587440871875-191322ee64b0?auto=format&fit=crop&w=800&q=70" alt="用户在浏览器地址栏核对网站域名的画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>入口判断：先看域名再看页面</h3>
+            <p>打开页面之前先核对域名拼写、协议与证书提示，再观察页面是否存在强制跳转与诱导下载。三个步骤花不了一分钟，却能避开绝大多数误触。</p>
+            <div class="meta-tags"><span class="tag">入口判断</span><span class="tag alt">基础</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">128</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="player" data-keywords="清晰度 分辨率 切换 码率 画质">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="屏幕上显示视频清晰度选项菜单的特写" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>清晰度切换：自动还是手动</h3>
+            <p>网络稳定时自动模式省心，但遇到带宽抖动容易频繁重缓冲。此时手动锁定一档较低清晰度，往往比反复等待更流畅。</p>
+            <div class="meta-tags"><span class="tag">播放设置</span><span class="tag alt">实用</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">96</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="player" data-keywords="字幕 音轨 语言 开关 字号">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="播放器字幕设置面板中的语言与字号选项" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>字幕与音轨：先设一次再省心</h3>
+            <p>字幕语言、字号与背景透明度通常会被记住。第一次观看时花两分钟设置好，后续切换内容就不必重复操作。</p>
+            <div class="meta-tags"><span class="tag">播放设置</span><span class="tag">字幕</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">74</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="device" data-keywords="手机 竖屏 横屏 移动端 适配">
+          <img src="https://images.unsplash.com/photo-1512428559087-560fa5ceab42?auto=format&fit=crop&w=800&q=70" alt="手持手机在通勤途中观看在线影视的横屏画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>手机端：横屏体验更完整</h3>
+            <p>多数播放器在横屏下才完整展开清晰度与字幕按钮。竖屏刷列表、横屏看内容，是移动端最省心的使用节奏。</p>
+            <div class="meta-tags"><span class="tag">设备适配</span><span class="tag alt">移动端</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">143</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="device" data-keywords="投屏 大屏 电视 客厅 镜像">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=70" alt="客厅大屏电视播放影视内容并与手机投屏联动" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>投屏到大屏：先确认同一网络</h3>
+            <p>投屏失败多数源于手机与电视不在同一无线网络。先连同一路由器，再检查系统投屏权限，成功率会明显提升。</p>
+            <div class="meta-tags"><span class="tag">设备适配</span><span class="tag">大屏</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">88</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="safety" data-keywords="安全 隐私 弹窗 下载 权限">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="电路板与安全防护概念相关的科技画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>安全习惯：拒绝不明安装包</h3>
+            <p>任何要求下载安装未知程序才能观看的引导都应保持警惕。浏览器直接播放、不索取多余权限，是更稳妥的选择。</p>
+            <div class="meta-tags"><span class="tag">安全习惯</span><span class="tag alt">必读</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">167</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="entry" data-keywords="书签 收藏夹 直达 快捷 记录">
+          <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=800&q=70" alt="桌面上整理好的浏览器书签与收藏夹界面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>用好浏览器书签，少走弯路</h3>
+            <p>把核对过的页面加入书签并分类命名，比每次重新搜索更稳妥。书签名称写清用途，隔一段时间清理失效条目。</p>
+            <div class="meta-tags"><span class="tag">入口判断</span><span class="tag">效率</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">61</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="safety" data-keywords="评论 反馈 举报 内容 社区">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="用户在网页评论区留下反馈与建议的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>看到问题内容，及时反馈</h3>
+            <p>遇到与描述不符、诱导跳转或明显异常的内容，记录页面地址与时间并提交反馈。清晰的反馈比情绪化表达更有效。</p>
+            <div class="meta-tags"><span class="tag">安全习惯</span><span class="tag">反馈</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="icon-btn like-btn" type="button" aria-pressed="false">👍 有帮助 <span class="count">52</span></button>
+            <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>观看指南：把体验细节一次讲清</h2>
+        <p>在线观看的体验差异，往往来自几个很具体的设置项。以下四步按「先核对、再设置、后适配、常维护」的顺序组织，适合收藏后逐条对照。</p>
+      </div>
+      <div class="feature-grid">
+        <div>
+          <h3>第一步：入口核对</h3>
+          <p>搜索「国产女久久九久小草免费在线看」会得到大量结果，先看域名是否拼写正确、是否启用 HTTPS、页面有没有突兀的跳转，再决定是否继续。浏览器地址栏的锁形标志与域名主体，是最直接的判断依据。</p>
+          <h3>第二步：播放设置</h3>
+          <p>进入播放页后，先把清晰度、字幕语言与音量调到舒适档位。网络一般时优先保证连续播放，而不是追求最高分辨率；字幕建议开启并设置合适字号，避免长时间观看造成眼部疲劳。</p>
+          <h3>第三步：设备适配</h3>
+          <p>手机端横屏观看更完整，平板适合放在支架上，电脑端则注意浏览器版本与硬件加速选项。大屏投屏前确认设备处于同一网络，并关闭手机端的省电限制，避免中途断连。</p>
+          <h3>第四步：日常维护</h3>
+          <p>定期清理浏览器缓存与失效书签，更新浏览器到较新版本，关闭来路不明的扩展。观看结束后退出登录状态，公共设备上尤其需要留意。良好的使用习惯，本身就是体验的一部分。</p>
+        </div>
+        <aside class="aside-box">
+          <h3>快速自查清单</h3>
+          <ul class="mini-list">
+            <li><span class="dot">✓</span><span>域名拼写正确，地址栏显示安全连接。</span></li>
+            <li><span class="dot">✓</span><span>页面未要求下载安装未知程序。</span></li>
+            <li><span class="dot">✓</span><span>清晰度与字幕已在播放前设置完成。</span></li>
+            <li><span class="dot">✓</span><span>移动端已切换横屏并关闭干扰弹窗。</span></li>
+            <li><span class="dot">✓</span><span>浏览器与系统保持较新版本。</span></li>
+          </ul>
+          <p style="margin:16px 0 0;font-size:.9rem">把这份清单存进备忘录，下次打开页面时按顺序过一遍即可。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="journal" class="surface">
+    <div class="container">
+      <div class="section-head">
+        <h2>看点资讯：体验层面的变化记录</h2>
+        <p>以下记录围绕在线观看体验的常见变化展开，按时间倒序排列，便于回查。内容为栏目视角的观察整理，供参考。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-12-01">2026 年 12 月 1 日</time>
+          <h3>移动端横屏切换更顺滑</h3>
+          <p>近期不少页面优化了横竖屏切换的过渡动画，旋转手机后按钮布局会重新排布。建议在横屏状态下完成清晰度与字幕设置，再回到观看。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-24">2026 年 11 月 24 日</time>
+          <h3>字幕字号与背景透明度成为关注点</h3>
+          <p>观众对字幕可读性的要求提高，字号、描边与背景透明度三项设置被频繁提及。深色画面配半透明背景字幕，通常能兼顾清晰与不遮挡。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>投屏稳定性与网络环境强相关</h3>
+          <p>同一无线网络是投屏成功的前提。若频繁断连，可尝试切换至 5GHz 频段，或暂时关闭其他占用带宽的设备，再重新发起投屏。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-06">2026 年 11 月 6 日</time>
+          <h3>浏览器版本对播放兼容性的影响</h3>
+          <p>较旧的浏览器内核可能无法正确解码部分编码格式，表现为黑屏或只有声音。更新浏览器通常能解决大部分兼容性问题，值得优先尝试。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-28">2026 年 10 月 28 日</time>
+          <h3>倍速播放的使用建议</h3>
+          <p>倍速适合回看信息密度较低的内容，但字幕滚动速度也会同步加快。需要仔细阅读字幕时，建议回到 1.0 倍速，避免遗漏关键信息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>围绕「国产女久久九久小草免费在线看」这一主题，读者最常提出的问题集中整理如下，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么同一个页面在不同设备上体验差别很大？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>屏幕尺寸、浏览器内核与网络环境都会影响表现。手机端按钮更紧凑、横屏才展开完整控制栏；电脑端则依赖浏览器版本与硬件加速。先确认设备与浏览器版本，再对比网络状况，通常能定位原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">清晰度自动切换总是反复缓冲怎么办？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>自动模式会随带宽波动调整码率，网络不稳时容易反复切换。建议手动锁定稍低一档的清晰度，牺牲少量画质换取连续播放；待网络稳定后再切回较高档位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">字幕显示不全或出现乱码是怎么回事？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>常见原因是字幕编码与播放器不匹配，或字体缺失。可尝试切换字幕语言、更换字体设置，或更新浏览器。若仅在特定内容出现，多半是该内容自身的字幕文件问题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">投屏没有反应，应该从哪一步排查？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>先确认手机与电视连接同一无线网络，再检查系统投屏权限是否开启，最后尝试重启路由器或更换频段。三步仍无效时，可改用有线连接或直接在大屏浏览器中打开页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">页面提示需要安装程序才能继续，可以信吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>不建议安装。正常网页播放通常不需要额外程序，此类提示存在误导风险。遇到时可直接关闭页面，并通过反馈入口提交页面地址，便于栏目整理提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何收藏本栏目并快速回访？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可使用浏览器书签功能保存本页，并在收藏时命名清楚。页面顶部的导航含页内锚点，收藏后可直接跳到内容精选或观看指南，减少重复查找。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="cta-strip">
+        <div>
+          <h2>让内容导航更好用</h2>
+          <p>如果你在使用过程中发现了更有参考价值的体验建议，或希望补充某类设备的使用说明，欢迎通过投稿入口提交。所有建议都会在整理后纳入后续更新。</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="openSubmit2">我要投稿</button>
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>国产女久久九久小草免费在线看</h3>
+        <p>围绕在线观看体验的内容导航栏目，整理入口判断、播放设置、设备适配与安全习惯相关的实用信息，帮助读者更从容地使用浏览器观看内容。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#intro">栏目介绍</a></li>
+          <li><a href="#library">内容精选</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#journal">看点资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li>理性判断页面来源与安全性</li>
+          <li>不下载来源不明的程序</li>
+          <li>公共设备使用后及时退出</li>
+          <li>遇到异常内容及时反馈</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国产女久久九久小草免费在线看 · 内容导航栏目</span>
+      <span>页面信息整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请简单描述你的建议或想补充的内容方向，我们会整理后纳入后续更新。</p>
+    <div class="modal-fields">
+      <label class="skip" for="submitTitle">标题</label>
+      <input id="submitTitle" type="text" placeholder="标题，例如：平板端字幕字号建议" maxlength="40">
+      <label class="skip" for="submitContent">内容</label>
+      <textarea id="submitContent" placeholder="写下你的建议，尽量具体一些…" maxlength="300"></textarea>
+      <button class="btn btn-primary" id="sendSubmit" type="button">提交建议</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* like + save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        countEl.textContent = Math.max(0, n - 1);
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已记录你的反馈，感谢支持');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var filterNote = document.getElementById('filterNote');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.getAttribute('data-cat') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords') || '')).toLowerCase();
+      var queryOk = !currentQuery || text.indexOf(currentQuery.toLowerCase()) !== -1;
+      var show = catOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterNote.textContent = '当前显示 ' + visible + ' 条内容，共 ' + cards.length + ' 条。';
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    currentQuery = searchInput.value.trim();
+    applyFilter();
+    if(currentQuery){
+      showToast('已按「' + currentQuery + '」筛选');
+    }
+  });
+
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){
+      currentQuery = '';
+      applyFilter();
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      } else {
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* modal */
+  var modal = document.getElementById('submitModal');
+  var openBtns = [document.getElementById('openSubmit'), document.getElementById('openSubmit2')];
+  var closeBtn = document.getElementById('closeModal');
+  var sendBtn = document.getElementById('sendSubmit');
+
+  function openModal(){
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    document.getElementById('submitTitle').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+  openBtns.forEach(function(b){ if(b) b.addEventListener('click', openModal); });
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+  sendBtn.addEventListener('click', function(){
+    var t = document.getElementById('submitTitle').value.trim();
+    if(!t){
+      showToast('请先填写标题');
+      return;
+    }
+    document.getElementById('submitTitle').value = '';
+    document.getElementById('submitContent').value = '';
+    closeModal();
+    showToast('建议已提交，感谢你的补充');
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  });
+
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制到剪贴板');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+        </html>
